@@ -15,9 +15,9 @@ ENTRY = (
     "Toast 1 slice of white bread until golden and crisp. Spread 1 tbsp "
     "chocolate-hazelnut spread edge to edge while it's still hot. Top with "
     "4 marshmallows and grill for 1 minute until puffed, golden and "
-    "blistered. Scatter 1 tbsp crushed digestive biscuit crumbs over the "
-    "top. Eat straight away, while the chocolate runs and the marshmallow "
-    "pulls in sticky ribbons."
+    "blistered. Scatter 1 tbsp crushed digestive biscuit crumbs and a pinch "
+    "of flaky sea salt over the top. Eat straight away, while the chocolate "
+    "runs and the marshmallow pulls in sticky ribbons."
 )
 
 
@@ -32,6 +32,7 @@ def main() -> None:
         "chocolate-hazelnut spread",
         "marshmallows",
         "digestive biscuit crumbs",
+        "flaky sea salt",
     ):
         assert ingredient in text, f"missing ingredient: {ingredient}"
     assert "butter" not in text.lower() and "oil" not in text.lower(), (
